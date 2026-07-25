@@ -1,8 +1,8 @@
 # 🤖 Customer Support NLP Intelligence
 
-An end-to-end **Natural Language Processing application** that analyzes customer support messages and converts unstructured text into actionable support intelligence.
+An end-to-end Natural Language Processing application that analyzes customer support messages and converts unstructured text into actionable support intelligence.
 
-The platform combines **Hugging Face Transformers, FastAPI, PyTorch, and Streamlit** to perform sentiment analysis, classify customer intent, detect urgency, extract keywords, and automatically route requests to the appropriate support team.
+The platform combines Hugging Face Transformers, FastAPI, PyTorch, and Streamlit to perform sentiment analysis, classify customer intent, detect urgency, extract keywords, and automatically route requests to the appropriate support team.
 
 ---
 
@@ -45,7 +45,7 @@ I've been charged twice for my subscription and nobody has responded.
 }
 ```
 
-The application identifies the customer's negative sentiment, recognizes the message as a billing issue, detects high urgency, extracts relevant keywords, and routes the request to **Billing Support**.
+The application identifies the customer's negative sentiment, recognizes the message as a billing issue, detects high urgency, extracts relevant keywords, and routes the request to Billing Support.
 
 ---
 
@@ -97,7 +97,7 @@ Structured JSON Response
 customer-support-nlp/
 │
 ├── app/
-│   ├── __init__.py
+│   ├── init.py
 │   ├── main.py
 │   ├── models.py
 │   └── nlp.py
@@ -320,7 +320,7 @@ This architecture can be extended for:
 
 ## 👨‍💻 Author
 
-**Girish V**
+Girish V
 
 AI/ML Engineer | Generative AI | NLP | Agentic AI | Python
 
@@ -334,4 +334,4 @@ https://www.linkedin.com/in/girish-genai-engineer
 
 ## 📄 License
 
-This project is licensed under the **MIT License**.
+This project is licensed under the MIT License.
